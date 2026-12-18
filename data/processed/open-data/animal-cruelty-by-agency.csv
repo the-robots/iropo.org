@@ -343,7 +343,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2020,CO,CO0470100,Fairplay,city,797,35,0,normalized
 2020,CO,CO0621800,Firestone,city,17013,393,1,normalized
 2020,CO,CO0220200,Florence,city,3952,118,1,normalized
-2020,CO,CO034019E,Fort Lewis College,university,,51,0,exact
+2020,CO,CO0340500,Fort Lewis College,university,,51,0,exact
 2020,CO,CO0440200,Fort Morgan,city,11471,806,1,normalized
 2020,CO,CO0210200,Fountain,city,31297,1585,3,normalized
 2020,CO,CO0450400,Fowler,city,1136,21,1,normalized
@@ -633,7 +633,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2020,GA,GA0600400,Alpharetta,city,68326,1689,0,normalized
 2020,GA,GA1290100,Americus,city,14910,1432,3,normalized
 2020,GA,GA0780400,Arcade,city,1991,76,1,normalized
-2020,GA,GA0290900,Athens Technical College,university,,0,0,exact
+2020,GA,,Athens Technical College,university,,0,0,none
 2020,GA,GA0290100,Athens-Clarke County,city,128152,8870,0,normalized
 2020,GA,GA0020000,Atkinson,nonmetro_county,,303,5,normalized
 2020,GA,GA0604200,Atlanta Metropolitan State College,university,,1,0,exact
@@ -1104,7 +1104,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2020,IA,IA0110100,Storm Lake,city,10282,600,0,normalized
 2020,IA,IA0850000,Story,metro_county,,287,0,normalized
 2020,IA,IA0850300,Story City,city,3307,117,0,normalized
-2020,IA,IA0860200,Tama,city,2717,76,0,normalized
+2020,IA,,Tama,city,2717,76,0,none
 2020,IA,IA0860000,Tama,nonmetro_county,,115,0,normalized
 2020,IA,IA0870000,Taylor,nonmetro_county,,65,0,normalized
 2020,IA,IA0160100,Tipton,city,3224,57,0,normalized
@@ -3615,7 +3615,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2020,ND,ND0130000,Dunn,nonmetro_county,,98,0,normalized
 2020,ND,ND0140000,Eddy,nonmetro_county,,117,0,normalized
 2020,ND,ND0110100,Ellendale,city,1232,29,0,normalized
-2020,ND,ND0180400,Emerado,city,451,24,2,normalized
+2020,ND,,Emerado,city,451,24,2,none
 2020,ND,ND0150000,Emmons,nonmetro_county,,137,0,normalized
 2020,ND,ND0090200,Fargo,city,126927,11633,8,normalized
 2020,ND,ND0160000,Foster,nonmetro_county,,13,1,normalized
@@ -3658,7 +3658,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2020,ND,ND0330000,Oliver,metro_county,,68,0,normalized
 2020,ND,ND0340000,Pembina,nonmetro_county,,151,0,normalized
 2020,ND,ND0350000,Pierce,nonmetro_county,,82,2,normalized
-2020,ND,ND0070500,Powers Lake,city,285,3,0,normalized
+2020,ND,,Powers Lake,city,285,3,0,none
 2020,ND,ND0360000,Ramsey,nonmetro_county,,86,0,normalized
 2020,ND,ND0370000,Ransom,nonmetro_county,,66,0,normalized
 2020,ND,ND0380000,Renville,nonmetro_county,,49,0,normalized
@@ -3675,7 +3675,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2020,ND,ND0220300,Steele,city,711,13,0,normalized
 2020,ND,ND0460000,Steele,nonmetro_county,,12,0,normalized
 2020,ND,ND0470000,Stutsman,nonmetro_county,,239,0,normalized
-2020,ND,ND0510500,Surrey,city,1452,15,1,normalized
+2020,ND,,Surrey,city,1452,15,1,none
 2020,ND,ND0530100,Tioga,city,1348,88,0,normalized
 2020,ND,ND0480000,Towner,nonmetro_county,,114,0,normalized
 2020,ND,ND0490000,Traill,nonmetro_county,,107,0,normalized
@@ -6887,7 +6887,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2020,WA,WA0180000,Kitsap,metro_county,,6308,7,normalized
 2020,WA,WA0190000,Kittitas,nonmetro_county,,552,2,normalized
 2020,WA,WA0200000,Klickitat,nonmetro_county,,96,0,normalized
-2020,WA,WA0060600,La Center,city,3459,172,0,normalized
+2020,WA,,La Center,city,3459,172,0,none
 2020,WA,WA0340400,Lacey,city,53826,2550,0,normalized
 2020,WA,WA0172600,Lake Forest Park,city,13604,547,0,normalized
 2020,WA,WA0311900,Lake Stevens,city,34600,1183,1,normalized
@@ -8002,7 +8002,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2021,CO,CO0621800,Firestone,city,15932,357,0,normalized
 2021,CO,CO0220200,Florence,city,3993,157,0,normalized
 2021,CO,CO0350300,Fort Collins,city,170744,8675,6,normalized
-2021,CO,CO034019E,Fort Lewis College,university,,86,0,exact
+2021,CO,CO0340500,Fort Lewis College,university,,86,0,exact
 2021,CO,CO0620100,Fort Lupton,city,8800,442,0,normalized
 2021,CO,CO0440200,Fort Morgan,city,11234,1093,1,normalized
 2021,CO,CO0210200,Fountain,city,31557,1794,1,normalized
@@ -8305,7 +8305,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2021,GA,GA0600400,Alpharetta,city,68954,1768,0,normalized
 2021,GA,GA1290100,Americus,city,14798,1351,0,normalized
 2021,GA,GA0780400,Arcade,city,2064,93,4,normalized
-2021,GA,GA0290900,Athens Technical College,university,,0,0,exact
+2021,GA,,Athens Technical College,university,,0,0,none
 2021,GA,GA0290100,Athens-Clarke County,city,127410,8604,0,normalized
 2021,GA,GA0020000,Atkinson,nonmetro_county,,222,2,normalized
 2021,GA,GAAPD0000,Atlanta,city,521274,41551,64,normalized
@@ -11514,7 +11514,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2021,MO,MO0420000,Henry,nonmetro_county,,652,5,normalized
 2021,MO,MO0500800,Herculaneum,city,4346,252,0,normalized
 2021,MO,MO0370200,Hermann,city,2311,118,0,normalized
-2021,MO,MO0220800,Highlandville,city,1070,0,0,normalized
+2021,MO,,Highlandville,city,1070,0,0,none
 2021,MO,MO0500400,Hillsboro,city,3404,182,0,normalized
 2021,MO,MO0953900,Hillsdale,city,1542,128,1,normalized
 2021,MO,MO0510100,Holden,city,2232,116,0,normalized
@@ -12285,7 +12285,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2021,ND,ND0130000,Dunn,nonmetro_county,,130,0,normalized
 2021,ND,ND0140000,Eddy,nonmetro_county,,75,1,normalized
 2021,ND,ND0110100,Ellendale,city,1160,17,0,normalized
-2021,ND,ND0180400,Emerado,city,464,29,0,normalized
+2021,ND,,Emerado,city,464,29,0,none
 2021,ND,ND0150000,Emmons,nonmetro_county,,122,1,normalized
 2021,ND,ND0090200,Fargo,city,127313,14485,21,normalized
 2021,ND,,Garrison,city,1458,52,0,none
@@ -12327,7 +12327,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2021,ND,ND0330000,Oliver,metro_county,,44,1,normalized
 2021,ND,ND0340000,Pembina,nonmetro_county,,135,0,normalized
 2021,ND,ND0350000,Pierce,nonmetro_county,,37,0,normalized
-2021,ND,ND0070500,Powers Lake,city,284,5,0,normalized
+2021,ND,,Powers Lake,city,284,5,0,none
 2021,ND,ND0360000,Ramsey,nonmetro_county,,173,1,normalized
 2021,ND,ND0370000,Ransom,nonmetro_county,,78,1,normalized
 2021,ND,ND0530400,Ray,city,989,4,0,normalized
@@ -12346,7 +12346,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2021,ND,ND0220300,Steele,city,701,8,0,normalized
 2021,ND,ND0460000,Steele,nonmetro_county,,25,0,normalized
 2021,ND,ND0470000,Stutsman,nonmetro_county,,208,0,normalized
-2021,ND,ND0510500,Surrey,city,1460,13,0,normalized
+2021,ND,,Surrey,city,1460,13,0,none
 2021,ND,,Thompson,city,1031,13,0,none
 2021,ND,ND0530100,Tioga,city,1405,47,0,normalized
 2021,ND,ND0480000,Towner,nonmetro_county,,74,0,normalized
@@ -13024,7 +13024,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2021,OH,OH0360200,Hillsboro,city,6576,355,0,normalized
 2021,OH,OH0521200,Hinckley Township,city,8174,94,0,normalized
 2021,OH,OH0370000,Hocking,metro_county,,855,4,normalized
-2021,OH,OH0051100,Hocking College,university,,76,0,exact
+2021,OH,,Hocking College,university,,76,0,none
 2021,OH,OH0481000,Holland,city,1682,603,0,normalized
 2021,OH,OH0781200,Howland Township,city,16220,519,0,normalized
 2021,OH,OH0780200,Hubbard,city,7320,309,0,normalized
@@ -15938,7 +15938,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2021,WA,WA0170800,Kirkland,city,97027,4057,4,normalized
 2021,WA,WA0180000,Kitsap,metro_county,,6426,6,normalized
 2021,WA,WA0190000,Kittitas,nonmetro_county,,513,1,normalized
-2021,WA,WA0060600,La Center,city,3674,135,0,normalized
+2021,WA,,La Center,city,3674,135,0,none
 2021,WA,WADI07000,La Push Tribal,tribal,,20,0,exact
 2021,WA,WA0340400,Lacey,city,55484,2925,0,normalized
 2021,WA,WA0172600,Lake Forest Park,city,13514,317,1,normalized
@@ -16544,7 +16544,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,AL,AL0310100,Attalla,city,5840,623,3,normalized
 2022,AL,AL0430100,Auburn,city,80759,3365,3,normalized
 2022,AL,AL0040000,Autauga,metro_county,,1044,13,normalized
-2022,AL,AL0040200,Autaugaville,city,787,12,0,normalized
+2022,AL,,Autaugaville,city,787,12,0,none
 2022,AL,AL0060000,Barbour,nonmetro_county,,124,1,normalized
 2022,AL,AL0050100,Bay Minette,city,8000,851,0,normalized
 2022,AL,AL0020600,Bayou La Batre,city,2166,563,0,normalized
@@ -16581,7 +16581,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,AL,AL0140100,Clanton,city,8799,1006,0,normalized
 2022,AL,AL0160000,Clarke,nonmetro_county,,372,6,normalized
 2022,AL,AL0170000,Clay,nonmetro_county,,184,5,normalized
-2022,AL,AL0260900,Clayhatchee,city,473,35,0,normalized
+2022,AL,,Clayhatchee,city,473,35,0,none
 2022,AL,AL0060200,Clayton,city,2258,53,0,normalized
 2022,AL,AL0180000,Cleburne,nonmetro_county,,621,7,normalized
 2022,AL,AL0080300,Cleveland,city,1242,48,0,normalized
@@ -16662,7 +16662,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,AL,AL0470300,Gurley,city,826,66,0,normalized
 2022,AL,AL0490400,Hackleburg,city,1430,41,0,normalized
 2022,AL,AL0670200,Haleyville,city,4366,694,0,normalized
-2022,AL,AL0250200,Hanceville,city,3261,293,2,normalized
+2022,AL,,Hanceville,city,3261,293,2,none
 2022,AL,AL0590900,Harpersville,city,1752,111,0,normalized
 2022,AL,AL0340300,Hartford,city,2666,100,1,normalized
 2022,AL,AL0520200,Hartselle,city,15626,524,3,normalized
@@ -17633,7 +17633,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,CO,CO0010800,Federal Heights,city,13987,1110,1,normalized
 2022,CO,CO0220200,Florence,city,3990,36,0,normalized
 2022,CO,CO0350300,Fort Collins,city,168045,10528,6,normalized
-2022,CO,CO034019E,Fort Lewis College,university,,106,0,exact
+2022,CO,CO0340500,Fort Lewis College,university,,106,0,exact
 2022,CO,CO0620100,Fort Lupton,city,8539,631,5,normalized
 2022,CO,CO0440200,Fort Morgan,city,11331,925,0,normalized
 2022,CO,CO0210200,Fountain,city,29447,1610,3,normalized
@@ -17943,7 +17943,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,GA,GA0680900,Alto,city,993,10,0,normalized
 2022,GA,GA1290100,Americus,city,15808,1262,0,normalized
 2022,GA,GA0780400,Arcade,city,1948,65,0,normalized
-2022,GA,GA0290900,Athens Technical College,university,,0,0,exact
+2022,GA,,Athens Technical College,university,,0,0,none
 2022,GA,GA0290100,Athens-Clarke County,city,128177,8465,0,normalized
 2022,GA,GAAPD0000,Atlanta,city,495707,42268,41,normalized
 2022,GA,GA0605400,Atlanta Public Schools,other,,841,0,exact
@@ -21460,7 +21460,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,MO,MO0070100,Adrian,city,1734,41,0,normalized
 2022,MO,MO0540100,Alma,city,394,0,0,normalized
 2022,MO,MO0020000,Andrew,metro_county,,374,6,normalized
-2022,MO,MO0470400,Arcadia,city,606,0,0,normalized
+2022,MO,,Arcadia,city,606,0,0,none
 2022,MO,MO0500700,Arnold,city,20794,829,0,normalized
 2022,MO,MO0390100,Ash Grove,city,1506,98,0,normalized
 2022,MO,MO0100500,Ashland,city,4948,130,0,normalized
@@ -22439,10 +22439,10 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,ND,ND0120000,Divide,nonmetro_county,,51,1,normalized
 2022,ND,ND0340300,Drayton,city,737,14,0,normalized
 2022,ND,ND0130000,Dunn,nonmetro_county,,112,0,normalized
-2022,ND,ND0400100,Dunseith,city,624,24,0,normalized
+2022,ND,,Dunseith,city,624,24,0,none
 2022,ND,ND0140000,Eddy,nonmetro_county,,48,0,normalized
 2022,ND,ND0110100,Ellendale,city,1067,13,0,normalized
-2022,ND,ND0180400,Emerado,city,449,35,0,normalized
+2022,ND,,Emerado,city,449,35,0,none
 2022,ND,ND0150000,Emmons,nonmetro_county,,122,2,normalized
 2022,ND,ND0090200,Fargo,city,127649,13681,15,normalized
 2022,ND,ND0160000,Foster,nonmetro_county,,12,1,normalized
@@ -22485,7 +22485,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,ND,ND0330000,Oliver,metro_county,,27,0,normalized
 2022,ND,ND0340000,Pembina,nonmetro_county,,116,1,normalized
 2022,ND,ND0350000,Pierce,nonmetro_county,,37,1,normalized
-2022,ND,ND0070500,Powers Lake,city,377,8,0,normalized
+2022,ND,,Powers Lake,city,377,8,0,none
 2022,ND,ND0360000,Ramsey,nonmetro_county,,129,0,normalized
 2022,ND,ND0370000,Ransom,nonmetro_county,,80,3,normalized
 2022,ND,ND0530400,Ray,city,666,2,0,normalized
@@ -22504,7 +22504,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,ND,ND0220300,Steele,city,657,22,0,normalized
 2022,ND,ND0460000,Steele,nonmetro_county,,17,0,normalized
 2022,ND,ND0470000,Stutsman,nonmetro_county,,175,0,normalized
-2022,ND,ND0510500,Surrey,city,1343,36,1,normalized
+2022,ND,,Surrey,city,1343,36,1,none
 2022,ND,,Thompson,city,1086,5,0,none
 2022,ND,NDDI01900,Three Affiliated Tribes,tribal,,741,0,exact
 2022,ND,ND0530100,Tioga,city,1922,62,0,normalized
@@ -22662,7 +22662,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,NH,NH0070800,Bow,city,8429,223,1,normalized
 2022,NH,NH0071000,Bradford,city,1726,24,0,normalized
 2022,NH,NH0080600,Brentwood,city,4610,88,1,normalized
-2022,NH,NH0051200,Bridgewater,city,1184,2,0,normalized
+2022,NH,,Bridgewater,city,1184,2,0,none
 2022,NH,NH0051400,Bristol,city,3303,121,0,normalized
 2022,NH,NH0061000,Brookline,city,5774,89,1,normalized
 2022,NH,NH0051600,Campton,city,3418,195,2,normalized
@@ -23473,7 +23473,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,OH,OH0360200,Hillsboro,city,6482,299,0,normalized
 2022,OH,OH0521200,Hinckley Township,city,8119,41,0,normalized
 2022,OH,OH0370000,Hocking,metro_county,,890,0,normalized
-2022,OH,OH0051100,Hocking College,university,,58,0,exact
+2022,OH,,Hocking College,university,,58,0,none
 2022,OH,OH0481000,Holland,city,1797,490,0,normalized
 2022,OH,OH0781200,Howland Township,city,17177,558,0,normalized
 2022,OH,OH0780200,Hubbard,city,7607,203,1,normalized
@@ -25401,7 +25401,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,TX,TX2203600,Dallas-Fort Worth International Airport,other,,1660,0,exact
 2022,TX,TX0580000,Dawson,nonmetro_county,,79,1,normalized
 2022,TX,TX1460300,Dayton,city,9451,447,0,normalized
-2022,TX,TX0470200,De Leon,city,2310,63,0,normalized
+2022,TX,,De Leon,city,2310,63,0,none
 2022,TX,TX0570800,DeSoto,city,55956,2609,1,normalized
 2022,TX,TX0620000,DeWitt,nonmetro_county,,194,0,normalized
 2022,TX,TX0590000,Deaf Smith,nonmetro_county,,89,0,normalized
@@ -26819,7 +26819,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2022,WA,WA0170800,Kirkland,city,91464,4490,2,normalized
 2022,WA,WA0180000,Kitsap,metro_county,,8239,9,normalized
 2022,WA,WA0190000,Kittitas,nonmetro_county,,559,2,normalized
-2022,WA,WA0060600,La Center,city,4142,159,0,normalized
+2022,WA,,La Center,city,4142,159,0,none
 2022,WA,WADI07000,La Push Tribal,tribal,,13,0,exact
 2022,WA,WA0340400,Lacey,city,55101,3339,0,normalized
 2022,WA,WA0172600,Lake Forest Park,city,13096,449,0,normalized
@@ -27577,7 +27577,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2023,AL,AL0670200,Haleyville,city,4350,547,4,normalized
 2023,AL,AL0490100,Hamilton,city,6956,423,2,normalized
 2023,AL,,Hammondville,city,422,0,0,none
-2023,AL,AL0250200,Hanceville,city,3305,174,0,normalized
+2023,AL,,Hanceville,city,3305,174,0,none
 2023,AL,AL0590900,Harpersville,city,1818,91,0,normalized
 2023,AL,AL0520200,Hartselle,city,15741,747,0,normalized
 2023,AL,AL0080800,Hayden,city,1351,91,0,normalized
@@ -28768,7 +28768,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2023,CO,CO0621800,Firestone,city,19199,468,1,normalized
 2023,CO,CO0220200,Florence,city,3887,168,0,normalized
 2023,CO,CO0350300,Fort Collins,city,168886,10028,12,normalized
-2023,CO,CO034019E,Fort Lewis College,university,,123,0,exact
+2023,CO,CO0340500,Fort Lewis College,university,,123,0,exact
 2023,CO,CO0620100,Fort Lupton,city,9273,611,4,normalized
 2023,CO,CO0440200,Fort Morgan,city,11405,861,0,normalized
 2023,CO,CO0210200,Fountain,city,28429,1579,0,normalized
@@ -29155,7 +29155,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2023,GA,GA1290100,Americus,city,15370,1193,1,normalized
 2023,GA,GA0780400,Arcade,city,1952,80,0,normalized
 2023,GA,GA0190100,Arlington,city,1125,92,0,normalized
-2023,GA,GA0290900,Athens Technical College,university,,0,0,exact
+2023,GA,,Athens Technical College,university,,0,0,none
 2023,GA,GA0290100,Athens-Clarke County,city,129595,8105,0,normalized
 2023,GA,GA0020000,Atkinson,nonmetro_county,,164,1,normalized
 2023,GA,GAAPD0000,Atlanta,city,500212,41756,31,normalized
@@ -29670,7 +29670,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2023,IA,IA0830000,Shelby,nonmetro_county,,244,0,normalized
 2023,IA,IA0710300,Sheldon,city,5447,273,0,normalized
 2023,IA,IA0730200,Shenandoah,city,4872,211,2,normalized
-2023,IA,,Sigourney,city,1978,0,0,none
+2023,IA,IA0540100,Sigourney,city,1978,0,0,normalized
 2023,IA,IA0840000,Sioux,nonmetro_county,,258,1,normalized
 2023,IA,IA0840500,Sioux Center,city,8517,104,0,normalized
 2023,IA,IA0970100,Sioux City,city,85365,7507,6,normalized
@@ -32895,7 +32895,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2023,MO,MO0050000,Barry,nonmetro_county,,460,2,normalized
 2023,MO,MO0060000,Barton,nonmetro_county,,222,4,normalized
 2023,MO,MO0070000,Bates,metro_county,,338,3,normalized
-2023,MO,MO0541100,Bates City,city,231,4,0,normalized
+2023,MO,,Bates City,city,231,4,0,none
 2023,MO,MO0390500,Battlefield,city,6317,78,0,normalized
 2023,MO,MO0950500,Bel-Nor,city,1353,52,0,normalized
 2023,MO,MO0950400,Bellefontaine Neighbors,city,10323,895,1,normalized
@@ -33863,9 +33863,9 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2023,ND,ND0120000,Divide,nonmetro_county,,46,0,normalized
 2023,ND,ND0340300,Drayton,city,741,7,0,normalized
 2023,ND,ND0130000,Dunn,nonmetro_county,,152,0,normalized
-2023,ND,ND0400100,Dunseith,city,615,36,0,normalized
+2023,ND,,Dunseith,city,615,36,0,none
 2023,ND,ND0110100,Ellendale,city,1090,18,0,normalized
-2023,ND,ND0180400,Emerado,city,437,22,1,normalized
+2023,ND,,Emerado,city,437,22,1,none
 2023,ND,ND0150000,Emmons,nonmetro_county,,122,1,normalized
 2023,ND,ND0090200,Fargo,city,134268,13882,22,normalized
 2023,ND,ND0160000,Foster,nonmetro_county,,10,0,normalized
@@ -33922,7 +33922,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2023,ND,ND0220300,Steele,city,668,28,0,normalized
 2023,ND,ND0460000,Steele,nonmetro_county,,19,0,normalized
 2023,ND,ND0470000,Stutsman,nonmetro_county,,146,0,normalized
-2023,ND,ND0510500,Surrey,city,1412,16,0,normalized
+2023,ND,,Surrey,city,1412,16,0,none
 2023,ND,,Thompson,city,1054,4,0,none
 2023,ND,NDDI01900,Three Affiliated Tribes,tribal,,697,1,exact
 2023,ND,ND0530100,Tioga,city,1964,86,2,normalized
@@ -36836,7 +36836,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2023,TX,TX1750200,Dawson,city,828,17,0,normalized
 2023,TX,TX0580000,Dawson,nonmetro_county,,67,1,normalized
 2023,TX,TX1460300,Dayton,city,9655,364,0,normalized
-2023,TX,TX0470200,De Leon,city,2332,59,1,normalized
+2023,TX,,De Leon,city,2332,59,1,none
 2023,TX,TX0570800,DeSoto,city,56257,2777,1,normalized
 2023,TX,TX0620000,DeWitt,nonmetro_county,,194,0,normalized
 2023,TX,TX0590000,Deaf Smith,nonmetro_county,,166,1,normalized
@@ -38380,7 +38380,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2023,WA,WA0170800,Kirkland,city,91861,4023,1,normalized
 2023,WA,WA0180000,Kitsap,metro_county,,6234,6,normalized
 2023,WA,WA0190000,Kittitas,nonmetro_county,,504,3,normalized
-2023,WA,WA0060600,La Center,city,4899,117,0,normalized
+2023,WA,,La Center,city,4899,117,0,none
 2023,WA,WADI07000,La Push Tribal,tribal,,10,0,exact
 2023,WA,WA0340400,Lacey,city,59545,3137,0,normalized
 2023,WA,WA0172600,Lake Forest Park,city,12982,471,0,normalized
@@ -39182,7 +39182,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2024,AL,AL0490400,Hackleburg,city,1441,59,1,normalized
 2024,AL,AL0670200,Haleyville,city,4286,462,3,normalized
 2024,AL,AL0490100,Hamilton,city,6963,536,0,normalized
-2024,AL,AL0250200,Hanceville,city,3363,185,2,normalized
+2024,AL,,Hanceville,city,3363,185,2,none
 2024,AL,AL0590900,Harpersville,city,1886,114,0,normalized
 2024,AL,AL0520200,Hartselle,city,16011,821,5,normalized
 2024,AL,AL0080800,Hayden,city,1359,56,0,normalized
@@ -39338,7 +39338,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2024,AL,AL0640500,Sumiton,city,2513,56,0,normalized
 2024,AL,AL0050900,Summerdale,city,1608,188,2,normalized
 2024,AL,AL0600000,Sumter,nonmetro_county,,6,0,normalized
-2024,AL,AL0080600,Susan Moore,city,804,15,0,normalized
+2024,AL,,Susan Moore,city,804,15,0,none
 2024,AL,AL0610100,Sylacauga,city,12109,1212,9,normalized
 2024,AL,AL0281200,Sylvania,city,1813,62,0,normalized
 2024,AL,AL0610200,Talladega,city,14590,1416,1,normalized
@@ -40527,7 +40527,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2024,CO,CO0621800,Firestone,city,19282,470,1,normalized
 2024,CO,CO0220200,Florence,city,3869,119,0,normalized
 2024,CO,CO0350300,Fort Collins,city,170509,9424,6,normalized
-2024,CO,CO034019E,Fort Lewis College,university,,108,0,exact
+2024,CO,CO0340500,Fort Lewis College,university,,108,0,exact
 2024,CO,CO0620100,Fort Lupton,city,9984,463,3,normalized
 2024,CO,CO0440200,Fort Morgan,city,11567,750,0,normalized
 2024,CO,CO0210200,Fountain,city,28037,1365,2,normalized
@@ -40940,7 +40940,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2024,GA,GA0680900,Alto,city,1005,13,0,normalized
 2024,GA,GA1290100,Americus,city,15541,1306,0,normalized
 2024,GA,GA0780400,Arcade,city,2008,58,0,normalized
-2024,GA,GA0290900,Athens Technical College,university,,0,0,exact
+2024,GA,,Athens Technical College,university,,0,0,none
 2024,GA,GA0290100,Athens-Clarke County,city,129765,7906,0,normalized
 2024,GA,GA0020000,Atkinson,nonmetro_county,,193,2,normalized
 2024,GA,GA0605400,Atlanta Public Schools,other,,897,0,exact
@@ -41489,7 +41489,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2024,IA,IA0830000,Shelby,nonmetro_county,,119,0,normalized
 2024,IA,IA0710300,Sheldon,city,5396,227,0,normalized
 2024,IA,IA0730200,Shenandoah,city,4872,218,0,normalized
-2024,IA,,Sigourney,city,1980,0,0,none
+2024,IA,IA0540100,Sigourney,city,1980,0,0,normalized
 2024,IA,IA0840000,Sioux,nonmetro_county,,248,0,normalized
 2024,IA,IA0840500,Sioux Center,city,8643,69,1,normalized
 2024,IA,IA0970100,Sioux City,city,85711,7418,1,normalized
@@ -44867,7 +44867,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2024,MO,MO1040100,Advance,city,1331,53,4,normalized
 2024,MO,MO0540100,Alma,city,391,0,0,normalized
 2024,MO,MO0020000,Andrew,metro_county,,216,6,normalized
-2024,MO,MO0470400,Arcadia,city,605,2,0,normalized
+2024,MO,,Arcadia,city,605,2,0,none
 2024,MO,MO0190100,Archie,city,1259,13,0,normalized
 2024,MO,MO0390100,Ash Grove,city,1501,73,2,normalized
 2024,MO,MO0100500,Ashland,city,5076,86,0,normalized
@@ -44878,7 +44878,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2024,MO,MO0050000,Barry,nonmetro_county,,771,4,normalized
 2024,MO,MO0060000,Barton,nonmetro_county,,226,3,normalized
 2024,MO,MO0070000,Bates,metro_county,,219,0,normalized
-2024,MO,MO0541100,Bates City,city,229,10,0,normalized
+2024,MO,,Bates City,city,229,10,0,none
 2024,MO,MO0390500,Battlefield,city,6285,99,0,normalized
 2024,MO,MO0950400,Bellefontaine Neighbors,city,10263,813,2,normalized
 2024,MO,MO0190200,Belton,city,26058,1522,10,normalized
@@ -45966,7 +45966,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2024,NH,NH0070800,Bow,city,8437,136,0,normalized
 2024,NH,NH0071000,Bradford,city,1736,11,0,normalized
 2024,NH,NH0080600,Brentwood,city,4742,79,0,normalized
-2024,NH,NH0051200,Bridgewater,city,1191,8,0,normalized
+2024,NH,,Bridgewater,city,1191,8,0,none
 2024,NH,NH0051400,Bristol,city,3290,174,1,normalized
 2024,NH,NH0061000,Brookline,city,5816,64,0,normalized
 2024,NH,NH0051600,Campton,city,3451,117,5,normalized
@@ -50769,7 +50769,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2024,WA,WA0170800,Kirkland,city,90687,3863,4,normalized
 2024,WA,WA0180000,Kitsap,metro_county,,6267,4,normalized
 2024,WA,WA0190000,Kittitas,nonmetro_county,,470,0,normalized
-2024,WA,WA0060600,La Center,city,4707,91,0,normalized
+2024,WA,,La Center,city,4707,91,0,none
 2024,WA,WADI07000,La Push Tribal,tribal,,14,0,exact
 2024,WA,WA0340400,Lacey,city,58872,2854,0,normalized
 2024,WA,WA0172600,Lake Forest Park,city,12812,371,0,normalized
@@ -52961,7 +52961,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2025,CO,CO0621800,Firestone,city,20148,491,1,normalized
 2025,CO,CO0220200,Florence,city,3893,263,1,normalized
 2025,CO,CO0350300,Fort Collins,city,171159,8034,6,normalized
-2025,CO,CO034019E,Fort Lewis College,university,,109,0,exact
+2025,CO,CO0340500,Fort Lewis College,university,,109,0,exact
 2025,CO,CO0620100,Fort Lupton,city,10504,389,4,normalized
 2025,CO,CO0440200,Fort Morgan,city,11907,699,1,normalized
 2025,CO,CO0210200,Fountain,city,29357,1195,1,normalized
@@ -53428,7 +53428,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2025,GA,GA1290100,Americus,city,15632,955,3,normalized
 2025,GA,GA1150400,Aragon,city,1517,14,0,normalized
 2025,GA,GA0780400,Arcade,city,2053,39,0,normalized
-2025,GA,GA0290900,Athens Technical College,university,,0,0,exact
+2025,GA,,Athens Technical College,university,,0,0,none
 2025,GA,GA0290100,Athens-Clarke County,city,129208,7660,0,normalized
 2025,GA,GA0020000,Atkinson,nonmetro_county,,210,0,normalized
 2025,GA,GAAPD0000,Atlanta,city,525939,39373,20,normalized
@@ -57343,7 +57343,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2025,MO,MO0020000,Andrew,metro_county,,243,2,normalized
 2025,MO,MO0470300,Annapolis,city,244,1,0,normalized
 2025,MO,MO0930100,Appleton City,city,1093,0,0,normalized
-2025,MO,MO0470400,Arcadia,city,605,0,0,normalized
+2025,MO,,Arcadia,city,605,0,0,none
 2025,MO,MO0190100,Archie,city,1281,11,0,normalized
 2025,MO,MO0500700,Arnold,city,21068,367,1,normalized
 2025,MO,MO0390100,Ash Grove,city,1525,56,2,normalized
@@ -57355,7 +57355,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2025,MO,MO0050000,Barry,nonmetro_county,,678,3,normalized
 2025,MO,MO0060000,Barton,nonmetro_county,,199,3,normalized
 2025,MO,MO0070000,Bates,metro_county,,287,3,normalized
-2025,MO,MO0541100,Bates City,city,233,8,0,normalized
+2025,MO,,Bates City,city,233,8,0,none
 2025,MO,MO0390500,Battlefield,city,6291,129,2,normalized
 2025,MO,MO0950400,Bellefontaine Neighbors,city,10329,792,3,normalized
 2025,MO,MO0190200,Belton,city,26341,1331,18,normalized
@@ -58602,7 +58602,7 @@ year,state,ori,agency_name,agency_type,population,total_offenses,animal_cruelty,
 2025,NH,NH0070800,Bow,city,8435,178,1,normalized
 2025,NH,NH0071000,Bradford,city,1738,11,0,normalized
 2025,NH,NH0080600,Brentwood,city,4855,78,3,normalized
-2025,NH,NH0051200,Bridgewater,city,1191,2,0,normalized
+2025,NH,,Bridgewater,city,1191,2,0,none
 2025,NH,NH0051400,Bristol,city,3280,128,0,normalized
 2025,NH,NH0061000,Brookline,city,5858,69,0,normalized
 2025,NH,NH0051600,Campton,city,3456,113,2,normalized
